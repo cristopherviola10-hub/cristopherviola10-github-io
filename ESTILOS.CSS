@@ -1,0 +1,281 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+  body{
+  font-family: "Google Sans", sans-serif;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+
+  display: flex;
+  align-items: center;
+  min-height: 70vh;
+  position: relative;
+
+}
+
+.menu {
+     position: absolute;
+     top: 0;
+     left: 0;
+     right: 0;
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     z-index: 1000;
+}
+
+
+.logo {
+  font-size: 25px;
+  color: blue;
+  text-transform: uppercase;
+  font-weight: 800;
+}
+
+.menu .navbar ul li {
+    position: relative;
+    float: left;
+}
+
+.menu .navbar ul li a {
+  font-size: 18px;
+  padding: 20px;
+  font-weight: 600;
+  color: #1d1d1b;
+  display: block;
+}
+
+.menu .navbar ul li a:hover {
+    color: blue;
+}
+
+#menu {
+  display: none;
+}
+
+.menu-icono {
+  width: 25px;
+}
+
+.menu label {
+  cursor: pointer;
+  display: none;
+}
+
+.submenu {
+   position: relative;
+}
+
+.submenu #carrito {
+  display: none;
+}
+
+.submenu:hover #carrito { 
+  display: block;
+  position: absolute;
+  right: 0;
+  backdrop-filter: blur(10px);
+  top: 100%;
+  z-index: 1;
+  background-color: #77777797;
+  padding: 20px;
+  min-width: 400px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+img { 
+  max-width: 100%; 
+}
+
+.container { 
+  width: 92%; 
+}
+
+.header { 
+  flex-direction: column; 
+  justify-content: center; 
+}
+
+.bg, .bg-2 { 
+  position: absolute; 
+  inset: 0; width: 100%; 
+  height: 100%; 
+  object-fit: cover; 
+  opacity: .15; 
+  z-index: -1; 
+}
+
+.menu { 
+  padding: 15px 0; 
+  margin: 0 auto; 
+}
+
+.header-content, .info-content, .app { 
+  display: grid; 
+  grid-template-columns: 1fr 1fr; 
+  gap: 40px; 
+  align-items: center; 
+}
+
+.header-content { 
+  padding: 110px 0 50px; 
+}
+
+h1 { 
+  font-size: 44px; 
+}
+
+h1 span { 
+  display: block; 
+  color: blue; 
+}
+
+h2 { 
+  font-size: 34px; 
+  margin-bottom: 15px; 
+}
+
+p { 
+  line-height: 1.6; 
+  margin-bottom: 15px; 
+  color: #555; 
+}
+
+.btn-1, .btn-2, .btn-3 { 
+  display: inline-block; 
+  padding: 11px 22px; 
+  border-radius: 6px; 
+  background: blue; 
+  color: #fff; 
+  font-weight: 600; 
+  cursor: pointer; 
+}
+
+.btn-1:hover, .btn-2:hover, .btn-3:hover { 
+  background: #001a99; 
+}
+
+section, .products { 
+  padding-top: 70px; 
+  padding-bottom: 70px; 
+}
+
+.breakfast, .products { 
+  text-align: center; 
+}
+
+.breakfast-content, .box-container, .footer-content { 
+  display: grid; 
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+  gap: 25px; 
+  margin-bottom: 30px; 
+}
+
+.box { 
+  border: 1px solid #ddd; 
+  border-radius: 10px; 
+  padding: 20px; 
+}
+
+.precio { 
+  font-size: 22px; 
+  font-weight: 700; 
+  color: #1d1d1b; 
+}
+
+.info { 
+  position: relative; 
+}
+
+.Descarga { 
+  display: flex; 
+  gap: 10px; 
+  flex-wrap: wrap; 
+}
+
+.Descarga img { 
+  width: 140px; 
+}
+
+.footer { 
+  background: #1d1d1b; 
+  color: #fff; 
+  padding: 50px 0 20px; 
+}
+
+.footer a { 
+  color: #ccc; 
+  line-height: 2; 
+}
+
+
+#img-carrito { 
+  width: 32px; 
+  cursor: pointer; 
+}
+
+#contador { 
+  background: blue; 
+  color: #fff; 
+  border-radius: 20px; 
+  padding: 2px 8px; 
+  font-size: 13px; 
+}
+
+.submenu.abierto #carrito { 
+  display: block; 
+  position: absolute; 
+  right: 0; 
+  top: 100%; 
+  z-index: 1; 
+  background: #fff; 
+  padding: 20px; 
+  box-shadow: 0 0 20px #0003; 
+}
+
+.submenu #carrito, .submenu:hover #carrito { 
+  background: #fff; 
+  min-width: min(400px, 90vw); 
+}
+
+#lista-carrito { 
+  width: 100%; 
+  margin-bottom: 10px; 
+  text-align: center; 
+}
+
+#lista-carrito img { 
+  width: 60px; 
+}
+
+.borrar { 
+  border: 0; 
+  background: none; 
+  color: #c00; 
+  font-size: 20px; 
+  cursor: pointer; 
+}
+
+@media (max-width: 800px) {
+  .menu label { display: block; order: -1; }
+  .menu .navbar { display: none; position: absolute; top: 100%; left: 0; right: 0; background: #fff; }
+  .menu .navbar ul li { float: none; }
+  #menu:checked ~ .navbar { display: block; }
+  .header-content, .info-content, .app { grid-template-columns: 1fr; text-align: center; }
+  .Descarga { justify-content: center; }
+  h1 { font-size: 32px; }
+}
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; }
+#comprar { border: 0; font: inherit; font-weight: 600; margin-left: 8px; }
